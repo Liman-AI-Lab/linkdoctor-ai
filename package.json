@@ -1,0 +1,17 @@
+{
+  "name": "wp-elementor-link-fixer-demo",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "crawl:broken-links": "node scripts/crawl-broken-links.js",
+    "fix:from-csv": "node scripts/wp-elementor-fix-from-csv.js",
+    "import:posts": "node scripts/import-posts-from-csv.js"
+  },
+  "devDependencies": {
+    "playwright": "^1.47.0"
+  },
+  "dependencies": {
+    "csv-parse": "^6.1.0",
+    "undici": "^7.16.0"
+  }
+}

@@ -1,0 +1,95 @@
+# WordPress core
+/wp-admin/
+/wp-includes/
+/wp-*.php
+/index.php
+/xmlrpc.php
+/license.txt
+/readme.html
+
+# Configuration with secrets
+wp-config.php
+.env
+.env.*
+
+# User content
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+wp-content/backup*/
+wp-content/wflogs/
+wp-content/debug.log
+
+# Third-party plugins (install separately)
+wp-content/plugins/*
+!wp-content/plugins/linkdoctor-ai/
+!wp-content/plugins/csv-posts-importer/
+!wp-content/plugins/elementor-rest-meta/
+
+# Third-party themes (install separately)
+wp-content/themes/*
+!wp-content/themes/.gitkeep
+
+# WordPress language files
+wp-content/languages/
+
+# Dependencies
+node_modules/
+vendor/
+
+# Docker volumes
+mysql_data/
+db_data/
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+debug.log
+error_log
+
+# Database dumps
+*.sql
+*.sql.gz
+*.sql.bz2
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Temporary files
+*.tmp
+*.temp
+.tmp/
+.temp/
+
+# Package lock files (optional - uncomment if needed)
+# package-lock.json
+# composer.lock
+
+# Build artifacts
+/dist/
+/build/
+
+# Test coverage
+/coverage/
+.nyc_output/
+
